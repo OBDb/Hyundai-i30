@@ -1,4 +1,4 @@
-command_id: 7E0.7E8.2102
+command_id: 7E0.7E8.2102|f=2023-;-2017
 test_cases:
 - expected_values:
     I30_COMMANDED_EVAPORATIVE_PURGE: 0
