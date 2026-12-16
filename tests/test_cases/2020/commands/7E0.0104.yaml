@@ -3,3 +3,24 @@ test_cases:
 - expected_values:
     LOAD_PCT: 0
   response: '7E803410400'
+- expected_values:
+    LOAD_PCT: 5.4902
+  response: 7E80341040E
+- expected_values:
+    LOAD_PCT: 6.27451
+  response: '7E803410410'
+- expected_values:
+    LOAD_PCT: 6.66667
+  response: '7E803410411'
+- expected_values:
+    LOAD_PCT: 7.45098
+  response: '7E803410413'
+- expected_values:
+    LOAD_PCT: 8.23529
+  response: '7E803410415'
+- expected_values:
+    LOAD_PCT: 10.58824
+  response: 7E80341041B
+- expected_values:
+    LOAD_PCT: 13.72549
+  response: '7E803410423'
