@@ -66,6 +66,16 @@ test_cases:
     7A8220100A83F0100A5
     7A8233F0100AAAAAAAA
 - expected_values:
+    I30_TP_FL: 37
+    I30_TP_FR: 37.6
+    I30_TP_RL: 34.2
+    I30_TP_RR: 33.6
+  response: |-
+    7A8101762C00BFFFF00
+    7A82100B9480100BC48
+    7A8220100AB420100A8
+    7A823410100AAAAAAAA
+- expected_values:
     I30_TP_FL: 37.2
     I30_TP_FR: 37.2
     I30_TP_RL: 34.2
